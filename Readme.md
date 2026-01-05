@@ -1,4 +1,4 @@
-# IoT Project - OnlyYou
+# IoT Project
 
 Đây là dự án IoT toàn diện bao gồm ứng dụng di động, dashboard web, backend server và firmware cho thiết bị ESP32. Hệ thống cho phép giám sát và điều khiển các thiết bị IoT từ xa.
 
@@ -8,10 +8,10 @@ Dự án được tổ chức thành 4 thành phần chính:
 
 | Thư mục | Thành phần | Công nghệ | Mô tả |
 | :--- | :--- | :--- | :--- |
-| **`app_new/`** | Mobile App | Flutter (Dart) | Ứng dụng người dùng để điều khiển thiết bị, kết nối BLE/Wi-Fi. |
+| **`app/`** | Mobile App | Flutter (Dart) | Ứng dụng người dùng để điều khiển thiết bị, kết nối BLE/Wi-Fi. |
 | **`web/`** | IDashboard | ReactJS | Giao diện web quản trị, xem thống kê và biểu đồ. |
-| **`backend_new/`** | Backend | Java (Spring Boot) | API Server, xử lý dữ liệu MQTT và quản lý hệ thống. |
-| **`lab207/`** | Firmware | C (ESP-IDF) | Mã nguồn cho ESP32-C3, xử lý cảm biến và giao tiếp mạng. |
+| **`backend/`** | Backend | Java (Spring Boot) | API Server, xử lý dữ liệu MQTT và quản lý hệ thống. |
+| **`esp/`** | Firmware | C (ESP-IDF) | Mã nguồn cho ESP32-C3, xử lý cảm biến và giao tiếp mạng. |
 
 ---
 
